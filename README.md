@@ -1,3 +1,5 @@
+> **Moved.** This repository is archived and no longer updated. The Depilot smart contracts now live at **[github.com/depilot-work/contracts](https://github.com/depilot-work/contracts)** (a mirror of the GitLab source). Deployed addresses and the `v2.2.0` tag are the same.
+
 [![CI](https://github.com/dao-envelop/uni-smart-wallet/actions/workflows/test.yml/badge.svg)](https://github.com/dao-envelop/uni-smart-wallet/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Solidity 0.8.26](https://img.shields.io/badge/Solidity-0.8.26-363636?logo=solidity)](https://soliditylang.org)
